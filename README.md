@@ -1,5 +1,7 @@
 # YOU.PDF
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 A real PDF toolkit API: upload PDFs to extract text, read metadata, merge
 documents, or split out page ranges.
 
