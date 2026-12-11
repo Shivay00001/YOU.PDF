@@ -36,3 +36,5 @@ on the PDF itself (scanned-image PDFs have no extractable text layer).
 ## Free online PDF tools
 
 Prefer no-install tools? The same merge, split, compress and extract jobs run free in the browser at [VisionQuantech Free PDF Tools](https://apps.visionquantech.com/pdf-tools/) — no signup, no watermark. Full walkthrough: [Free PDF Tools Online: The Complete 2026 Guide](https://visionquantech.com/blog/free-pdf-tools-online-guide).
+
+Merge only? [Merge PDF online free, no watermark — full guide](https://visionquantech.com/blog/merge-pdf-online-free-guide) — the browser merger at [PDF Merger](https://apps.visionquantech.com/pdf-merger/) combines up to 20 files / 50 MB total, client-side, no upload.
