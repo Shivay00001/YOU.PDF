@@ -39,3 +39,4 @@ Prefer no-install tools? The same merge, split, compress and extract jobs run fr
 
 Merge only? [Merge PDF online free, no watermark — full guide](https://visionquantech.com/blog/merge-pdf-online-free-guide) — the browser merger at [PDF Merger](https://apps.visionquantech.com/pdf-merger/) combines up to 20 files / 50 MB total, client-side, no upload.
 - **Split PDF pages online free, no signup** — ranges to one PDF or every page to a ZIP, in your browser: [tool](https://apps.visionquantech.com/pdf-splitter/) · [complete guide](https://visionquantech.com/blog/split-pdf-online-free-guide)
+- [Compress PDF online free — no signup, no upload (complete guide)](https://visionquantech.com/blog/compress-pdf-online-free-guide) · [Free PDF compressor tool](https://apps.visionquantech.com/pdf-compressor/)
