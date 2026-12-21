@@ -51,3 +51,4 @@ Merge only? [Merge PDF online free, no watermark — full guide](https://visionq
 - Excel to PDF, honestly: first sheet, values only, dates become serial numbers — [Excel to PDF Converter Online Free guide](https://visionquantech.com/blog/excel-to-pdf-converter-online-free-guide) (free browser tool, no upload).
 
 - [Extract text from PDF online free — honest guide](https://visionquantech.com/blog/extract-text-online-free-guide): what a browser text-layer extractor really returns (one line per page, no OCR, scanned PDFs empty), compared with iLovePDF, Smallpdf, Sejda and PDF24.
+- Guide: [JPG to PDF online free — no-upload, one image per page, EXIF privacy explained](https://visionquantech.com/blog/jpg-to-pdf-online-free-guide.html) — how browser-only image-to-PDF conversion works, page-size maths, and honest limits.
